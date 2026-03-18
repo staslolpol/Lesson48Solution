@@ -2,7 +2,7 @@
 #include <iostream>
 #include <string>
 
-#define DEFAUT_SIZE 1000000
+#define DEFAUT_SIZE 100000
 
 using namespace std;
 
